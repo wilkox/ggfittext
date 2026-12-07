@@ -2,7 +2,8 @@ Package: ggfittext
 Title: Fit Text Inside a Box in 'ggplot2'
 Version: 0.10.4.9000
 Authors@R: c(person("David", "Wilkins", email = "david@wilkox.org",
-                  role = c("aut", "cre")), 
+                  role = c("aut", "cre"),
+                  comment = c(ORCID = "0000-0002-3385-8981")),
              person("Brady", "Johnston", email = "brady.johnston@me.com", 
                   role = c("ctb"))
              )
